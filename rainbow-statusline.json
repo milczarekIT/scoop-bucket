@@ -1,19 +1,19 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/milczarekIT/rainbow-statusline/releases/download/v0.2.0/rainbow-statusline_windows_amd64.zip",
+            "url": "https://github.com/milczarekIT/rainbow-statusline/releases/download/v0.3.0/rainbow-statusline_windows_amd64.zip",
             "bin": [
                 "rainbow-statusline.exe"
             ],
-            "hash": "f1daef55692dd4a280e3705c78d1d80f599b676b9cb806747f1a27e912aa6aa4"
+            "hash": "35de1af152b36a6c560ff610ccdd8d9e1d4435f2fca13cef668ca7744574121a"
         },
         "arm64": {
-            "url": "https://github.com/milczarekIT/rainbow-statusline/releases/download/v0.2.0/rainbow-statusline_windows_arm64.zip",
+            "url": "https://github.com/milczarekIT/rainbow-statusline/releases/download/v0.3.0/rainbow-statusline_windows_arm64.zip",
             "bin": [
                 "rainbow-statusline.exe"
             ],
-            "hash": "a7d60bb2ccb7c4e7f6fedf82d718a4d69e0b6cf3536fd698d422ec73d654b653"
+            "hash": "f254704ccab69613d8e16982072655e4b284d5f836f2895e0b0b5ce98aea5600"
         }
     },
     "homepage": "https://github.com/milczarekIT/rainbow-statusline",
